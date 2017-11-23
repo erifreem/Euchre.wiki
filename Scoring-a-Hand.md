@@ -56,4 +56,18 @@ This function assigns to each a card a score based on how valuable it would be w
         return 0;
     }
 
+     public int trumpRank() {
+        if (rank == 'A'){
+            return 9;
+        }
+        if (rank == 'K'){
+            return 7;
+        }
+        if (rank == 'Q'){
+            return 6;
+        }
+        return 4;
+    }
+
+
 This gives us a general framework for judging our chances of winning a round with a given suit as trump. Deciding what value makes it worth pulling the trigger on a trump call is a tricky question.
