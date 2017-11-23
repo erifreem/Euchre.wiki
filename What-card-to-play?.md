@@ -5,5 +5,5 @@ The first rule of Euchre is that when you play is more important than what you p
 [computerLeadOff](https://github.com/erifreem/Euchre/wiki/computerLeadOff)
   computerSecondPlay
   computerThirdPlay
-  computerFourthPlay
+  [computerFourthPlay](https://github.com/erifreem/Euchre/wiki/computerFourthPlay)
 
