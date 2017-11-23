@@ -1,4 +1,4 @@
-#Leading off
+# Leading off
 The player who leads off a trick has the most power over what happens during that trick. This is because they get to determine the lead suit: the other three players have to play the same suit if able. However, playing first is also a dangerous spot because you have no idea what your opponents have up their sleeves. Thus, the lead off spot is typically a spot to either go all-in with a surefire play like the Right Bauer or an Ace, or play conservative and basically concede the trick to save your valuable cards for later tricks. Here is the hub function that the CPU uses to decide what card to play in a lead-off situation: 
 
      /**
