@@ -56,6 +56,12 @@ This function assigns to each a card a score based on how valuable it would be w
         return 0;
     }
 
+
+    /**
+     * returns the relative value of card if it is the trump suit, used solely by
+     * CPU in deciding whether to call trump
+     * @return numeric value
+     */
      public int trumpRank() {
         if (rank == 'A'){
             return 9;
