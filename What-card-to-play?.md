@@ -2,8 +2,8 @@ Deciding what card to play is generally a less complicated decision than decidin
 
 The first rule of Euchre is that when you play is more important than what you play, So I made a separate function for each placement order: first, second, third, and last. Here a links to the explanation of each function:
 
-computerLeadOff
-computerSecondPlay
-computerThirdPlay
-computerFourthPlay
+[computerLeadOff](https://github.com/erifreem/Euchre/wiki/computerLeadOff)
+  computerSecondPlay
+  computerThirdPlay
+  computerFourthPlay
 
