@@ -7,4 +7,4 @@ At the start of each round, after the hands are dealt, the players are given a c
 
 Learn how the decision to make a first-round trump call is made [here](https://github.com/erifreem/Euchre/wiki/First-Round-Trump-Calls).
 
-Learn how the decision to make a second-round trump call is made .
+Learn how the decision to make a second-round trump call is made [here](https://github.com/erifreem/Euchre/wiki/Second-Round-Trump-Calls).
