@@ -4,3 +4,7 @@ Like most trick-taking games, the game of Euchre revolves around having a "trump
 At the start of each round, after the hands are dealt, the players are given a chance to decide which suit will be the "trump" suit for the round. As a player, you want trump to be a suit you have several cards of, because it makes those cards more powerful. But the decision to call is never easy, because of the fundamental problem of Euchre: **Calling trump inherently puts your team at a disadvantage**. When the trump-calling team wins the round, they only get 1 point, unless they take all 5 tricks. But if the other team wins, they automatically get 2 points. So, in a perfect world, a Euchre player would like to never call trump. But of course, it's hard to win a round at all when you don't have many trump cards, so sometimes you have to accept that disadvantage and make the call. The toughest decision in Euchre strategy lies in deciding exactly when the benefit outweighs the risk of calling trump.
 
 [Here](https://github.com/erifreem/Euchre/wiki/Scoring-a-Hand) I discuss the general framework for judging the strength of a hand with a certain trump suit.
+
+Learn how the decision to make a first-round trump call is made [here](https://github.com/erifreem/Euchre/wiki/First-Round-Trump-Calls).
+
+Learn how the decision to make a second-round trump call is made .
