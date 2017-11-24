@@ -1,4 +1,4 @@
-# Last Play
+# Playing last
 Playing the last card of a trick is actually the best position to be in, since you get to see what everyone else plays first. As such, deciding which card to play from the four-spot is simple: if your opponent is winning the trick but you can top them, do so at the lowest possible cost. Otherwise, throw out your worst card. Here is the function:
 
     /**
