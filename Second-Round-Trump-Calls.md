@@ -12,7 +12,7 @@ Here is the function:
      * @param suit the suit of the faceUp card
      * @return the suit being called trump, or the null character for a pass
      */
-   public char trumpSecondRound(char suit) {
+    public char trumpSecondRound(char suit) {
         int options[] = scoreSuits(suit);
 
        //if all suits work fairly well, pass
