@@ -7,21 +7,21 @@ The Player constructor is used by the Euchre constructor to create the game's fo
 
     public class Player {
 
-    private char type;
-    private char team;
-    private String name;
+       private char type;
+       private char team;
+       private String name;
 
-    private ArrayList<Card> hand = new ArrayList<>();
-    private ArrayList<Card> eligible = new ArrayList<>();
+       private ArrayList<Card> hand = new ArrayList<>();
+       private ArrayList<Card> eligible = new ArrayList<>();
 
-    /**
-     * initializes player at start of game
-     * @param t type of player (human or computer)
-     * @param te team player is on (orange of blue)
-     * @param n name of player
-     */
-    Player(char t, char te, String n){
-        type = t;
-        team = te;
-        name = n;
-    }
+       /**
+       * initializes player at start of game
+       * @param t type of player (human or computer)
+       * @param te team player is on (orange of blue)
+       * @param n name of player
+       */
+       Player(char t, char te, String n){
+           type = t;
+           team = te;
+           name = n;
+       }
