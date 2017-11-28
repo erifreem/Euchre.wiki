@@ -6,6 +6,9 @@ Here you will find a brief summary of the structure of each of the four source f
 
 Summary of classes:
 [Euchre](https://github.com/erifreem/Euchre/wiki/Euchre)
+
 [Round](https://github.com/erifreem/Euchre/wiki/Round)
+
 [Card](https://github.com/erifreem/Euchre/wiki/Card)
+
 [Player](https://github.com/erifreem/Euchre/wiki/Player)
