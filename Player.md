@@ -4,3 +4,24 @@ An object of the Player class represents each of the games four players. These o
 
 ## Constructor
 The Player constructor is used by the Euchre constructor to create the game's four players at the very start of the game. The constructor assigns the player name, team, and type.
+
+   public class Player {
+
+    private char type;
+    private char team;
+    private String name;
+
+    private ArrayList<Card> hand = new ArrayList<>();
+    private ArrayList<Card> eligible = new ArrayList<>();
+
+    /**
+     * initializes player at start of game
+     * @param t type of player (human or computer)
+     * @param te team player is on (orange of blue)
+     * @param n name of player
+     */
+    Player(char t, char te, String n){
+        type = t;
+        team = te;
+        name = n;
+    }
