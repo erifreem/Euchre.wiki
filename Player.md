@@ -5,7 +5,7 @@ An object of the Player class represents each of the games four players. These o
 ## Constructor
 The Player constructor is used by the Euchre constructor to create the game's four players at the very start of the game. The constructor assigns the player name, team, and type.
 
-   public class Player {
+    public class Player {
 
     private char type;
     private char team;
