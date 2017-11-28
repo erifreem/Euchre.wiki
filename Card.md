@@ -1,0 +1,3 @@
+# Card.java
+
+Objects of the Card class are created to represent the 24 cards of the Euchre deck at the start of each round. A Card object scores two variables, suit and rank. The class functions allow for reasoning and comparison about Euchre cards.  Most of the methods in Card are merely used to control game flow logic, like determining which card wins a trick. A few functions, however, assist in computer AI decisions.
